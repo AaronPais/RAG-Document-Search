@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 logging.getLogger("pypdf").setLevel(logging.ERROR)
 
-folder = r"Data"
+folder = r"Data"                                               # check this path
 output_file = "documents.json"
 failed_file = "failed_files.json"
 SOFFICE = r"C:\Program Files\LibreOffice\program\soffice.exe"  # check this path
