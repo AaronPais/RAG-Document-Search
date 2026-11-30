@@ -47,7 +47,7 @@ If you only have `.txt`, `.html`, `.xml`, `.log`, `.csv` and `.pdf` files, Libre
 **Setup**
 
 1. Install LibreOffice from [libreoffice.org](https://www.libreoffice.org/download/download/).
-2. Set the path to `soffice.exe` in `extractor.py` (and in the ingestion script if it has its own copy):
+2. Set the path to `soffice.exe` in `DataExtraction.py` (and in the ingestion script if it has its own copy):
 
    ```python
    SOFFICE = r"C:\Program Files\LibreOffice\program\soffice.exe"
